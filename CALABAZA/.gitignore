@@ -1,0 +1,8 @@
+# Archivos temporales generados por Office y Python: no forman parte del proyecto.
+~$*
+__pycache__/
+*.py[cod]
+
+# Metadatos locales del sistema.
+Thumbs.db
+.DS_Store
